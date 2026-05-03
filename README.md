@@ -1,3 +1,6 @@
+# 💫 About Me:
+I am a passionate and dedicated Software Engineer with a strong foundation in Java, Spring Boot, and MySQL. I enjoy turning ideas into practical applications and have hands-on experience building projects such as Library Management Systems, Bank Management Systems, and Meal Management Systems.<br><br>My focus is on writing clean, efficient, and scalable code while constantly improving my skills in Data Structures & Algorithms to strengthen problem-solving and backend development.<br><br>I thrive in collaborative environments where I can contribute, learn, and grow while delivering solutions that make a real impact. Currently, I am exploring ways to integrate my DSA problem-solving skills into projects and working on deploying applications for real-world use.
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1Gjc4igYUF/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/pranta-saha-027ba927b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prantasaha907@gmail.com) 
